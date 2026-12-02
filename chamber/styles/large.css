@@ -253,6 +253,17 @@
 		grid-template-columns: 1fr 1fr 1fr;
 	}
 
+	.discover-card {
+		grid-template-columns: 1fr;
+		grid-template-rows: 3rem auto auto 1fr auto;
+		grid-template-areas:
+			'title'
+			'image'
+			'address'
+			'description'
+			'button';
+	}
+
 	.join-form button[type='submit'] {
 		width: calc(50% - 2.25rem);
 	}
