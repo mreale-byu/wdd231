@@ -1,7 +1,7 @@
 /* Loads the member records and turns them into display-ready members. */
 
 export const membershipLevels = {
-	1: { label: "Member", modifier: "badge-member" },
+	1: { label: "Member", modifier: "badge-ice" },
 	2: { label: "Silver", modifier: "badge-silver" },
 	3: { label: "Gold", modifier: "badge-gold" }
 };

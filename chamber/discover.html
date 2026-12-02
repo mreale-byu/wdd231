@@ -19,6 +19,7 @@
     <link rel="canonical" href="https://mreale-byu.github.io/wdd231/chamber/discover.html">
     <link rel="stylesheet" href="styles/normalize.css">
     <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/medium.css">
     <link rel="stylesheet" href="styles/large.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,6 +28,7 @@
     <link rel="icon" type="image/png" sizes="64x64" href="images/favicon-64x64.png">
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
     <script src="scripts/navigation.js" defer></script>
+    <script type="module" src="data/places.mjs"></script>
     <script type="module" src="scripts/discover.js"></script>
     <script src="scripts/dates.js" defer></script>
 </head>
@@ -46,6 +48,9 @@
     </header>
     <main>
         <h1>Discover</h1>
+        <div id="discover-container" class="card-grid">
+            <p id="visitor-message"></p>
+        </div>
     </main>
     <footer>
         <div class="address">

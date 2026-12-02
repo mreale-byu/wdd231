@@ -42,7 +42,6 @@
 		padding: 1rem 0 3rem;
 	}
 
-	/* crazy, but works! */
 	main > :not(.hero) {
 		padding-right: 1.5rem;
 		padding-left: 1.5rem;
@@ -68,7 +67,8 @@
 		font-size: 2rem;
 	}
 
-	.hero-intro p {
+	.hero-intro p,
+	.weather-description {
 		font-size: 1.15rem;
 	}
 
@@ -79,11 +79,6 @@
 
 	.directory-view {
 		justify-content: flex-end;
-	}
-
-	#directory.grid,
-	#spotlight {
-		grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
 	}
 
 	#directory.list .member-row {
@@ -116,7 +111,7 @@
 		white-space: nowrap;
 	}
 
-	.event-grid {
+	.card-grid {
 		grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
 	}
 
@@ -144,10 +139,6 @@
 
 	.weather-temp {
 		font-size: clamp(2.5rem, 4vw, 3.25rem);
-	}
-
-	.weather-description {
-		font-size: 1.15rem;
 	}
 
 	.weather-range {
@@ -254,14 +245,12 @@
 		grid-column: span 2;
 	}
 
-	.join-form {
+	.card-body {
 		padding: 1.5rem;
 	}
 
-	.membership-body,
-	.join-modal-body,
-	.thankyou-body {
-		padding: 1.5rem;
+	#discover-container {
+		grid-template-columns: 1fr 1fr 1fr;
 	}
 
 	.join-form button[type='submit'] {
@@ -269,5 +258,4 @@
 	}
 
 }
-
 

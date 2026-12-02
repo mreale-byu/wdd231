@@ -13,7 +13,7 @@ function forecastDay(day) {
 
 export function weatherCard(current, forecast) {
 	return `
-		<p class="weather-title">${current.city} &middot; Now</p>
+		<p class="weather-title card-title">${current.city} &middot; Now</p>
 		<div class="weather-body">
 			<div class="weather-now">
 				<p class="weather-current">
@@ -23,8 +23,8 @@ export function weatherCard(current, forecast) {
 				<p class="weather-description">${current.description}</p>
 			</div>
 			<p class="weather-range">
-				<span class="badge badge-cool">Min ${current.min}&deg;</span>
-				<span class="badge badge-warm">Max ${current.max}&deg;</span>
+				<span class="badge badge-ice">Min ${current.min}&deg;</span>
+				<span class="badge badge-gold">Max ${current.max}&deg;</span>
 			</p>
 			<div class="forecast">
 				<h3>3-Day Forecast</h3>

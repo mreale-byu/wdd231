@@ -14,14 +14,8 @@ function renderMembers(template) {
 }
 
 function showView(view) {
-	directory.className = view;
+	directory.className = view === "list" ? "list" : "card-grid grid";
 	renderMembers(view === "list" ? memberRow : memberCard);
-}
-
-function selectView(selectedButton) {
-	gridButton.setAttribute("aria-pressed", String(selectedButton === gridButton));
-	listButton.setAttribute("aria-pressed", String(selectedButton === listButton));
-	showView(selectedButton === listButton ? "list" : "grid");
 }
 
 async function showDirectory() {
@@ -34,7 +28,7 @@ async function showDirectory() {
 	}
 }
 
-gridButton.addEventListener("click", () => selectView(gridButton));
-listButton.addEventListener("click", () => selectView(listButton));
+gridButton.addEventListener("click", () => showView("grid"));
+listButton.addEventListener("click", () => showView("list"));
 
 showDirectory();

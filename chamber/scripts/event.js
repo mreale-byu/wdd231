@@ -3,7 +3,7 @@
 import { eventCard } from "./event-template.js";
 
 const accessLevels = {
-	1: { label: "Open to all", modifier: "badge-member" },
+	1: { label: "Open to all", modifier: "badge-ice" },
 	2: { label: "Members only", modifier: "badge-gold" },
 	3: { label: "Ticketed", modifier: "badge-silver" }
 };
